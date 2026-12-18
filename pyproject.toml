@@ -1,0 +1,14 @@
+[project]
+name = "tools"
+version = "0.1.0"
+description = "Assistente per una scuola di guida sportiva"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "chainlit>=2.0.603,<3",
+    "openai>=1.60.2,<2",
+    "python-dotenv>=1,<2"
+]
+
+[build-system]
+requires = ["poetry-core>=2,<3"]
+build-backend = "poetry.core.masonry.api"
